@@ -76,7 +76,7 @@ spake2==0.8
 tensorboardX==1.9
 terminado==0.8.2
 testpath==0.4.2
-torch==1.2.0+cu92
+torch==2.13.0
 torchfile==0.1.0
 torchvision==0.4.0+cu92
 tornado==6.0.3
